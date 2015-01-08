@@ -8,6 +8,7 @@ Install instructions
     # Install package
     mkdir HLTStudies
     cd HLTStudies
+    eval "$(ssh-agent -s)";ssh-add ~/.ssh/id_rsa # define ssh agent
     git init
     git remote add origin git@github.com:ndaci/HLTStudies.git
     git fetch origin
