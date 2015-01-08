@@ -10,6 +10,7 @@ Install instructions
     cd HLTStudies
     git init
     git remote add origin git@github.com:ndaci/HLTStudies.git
+    git fetch origin
     git pull origin master
 
     # Get your own branch if already existing
