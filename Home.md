@@ -12,7 +12,11 @@ Install instructions
     git init
     git remote add origin git@github.com:ndaci/HLTStudies.git
     git fetch origin
+
+    # Get contents from the master branch
     git pull origin master
+    # Alternatively you can directly track locally the remote master branch
+    git checkout --track origin/master
 
     # Get your own branch if already existing
     git checkout --track origin/YourName
