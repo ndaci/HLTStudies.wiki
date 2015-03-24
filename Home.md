@@ -4,6 +4,7 @@ Install instructions
     scram p CMSSW_7_3_0
     cd CMSSW_7_3_0/src
     cmsenv
+    scram b -j 4
     
     # Install package
     mkdir HLTStudies
