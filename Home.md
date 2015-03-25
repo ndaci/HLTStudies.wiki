@@ -4,7 +4,6 @@ Install instructions
     scram p CMSSW_7_3_0
     cd CMSSW_7_3_0/src
     cmsenv
-    scram b -j 4
     
     # Install package
     mkdir HLTStudies
@@ -25,3 +24,6 @@ Install instructions
     # Create your own branch
     git checkout -b YourName
     git push origin YourName    
+
+    # Compile the area before running any job
+    scram b -j 4
