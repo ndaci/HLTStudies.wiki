@@ -1,8 +1,8 @@
 Install instructions
 
     # Install CMSSW
-    scram p CMSSW_7_3_0
-    cd CMSSW_7_3_0/src
+    scram p CMSSW_7_4_0_pre9
+    cd CMSSW_7_4_0_pre9/src
     cmsenv
     
     # Install package
